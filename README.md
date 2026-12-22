@@ -49,17 +49,9 @@ O maior mistério da máquina: **não consigo encontrar o driver de áudio**. Se
 
 **Se você sabe de alguma coisa — driver, manual, propaganda, ou se você RECEBEU um desses na época — por favor abra uma issue neste repositório ou comente nos vídeos.** Qualquer informação ajuda a reconstruir essa história.
 
-Enquanto o driver não aparece, a minha solução foi montar uma **Covox na porta paralela (LPT1/378h)** e escrever software para ela. Projetos de código aberto que nasceram nessa máquina:
-
-- [FCE Ultra com som Covox](https://github.com/virbickas/fceu-covox) — emulador de Nintendinho para MS-DOS
-- [Covox36](https://github.com/virbickas/covox36-mame) — MAME 0.36 para MS-DOS com som Covox
-- [Menu do Nintendinho](https://github.com/virbickas/menu-nes-retrotrecos) — menu estilo cracktro para os emuladores
-
-Com isso a maquininha roda MS-DOS puro, emuladores e jogos com som pela Covox.
-
 ## Vídeos
 
-- [ATM-1018: o computador que o Brasil nunca viu — Internet Terminal da Asia Total](https://www.youtube.com/watch?v=u_vYsR9Kbkg) (18:30) — a máquina por fora e por dentro, Windows CE, a placa, a Covox e jogos rodando
+- [ATM-1018: o computador que o Brasil nunca viu — Internet Terminal da Asia Total](https://www.youtube.com/watch?v=u_vYsR9Kbkg) (18:30) — a máquina por fora e por dentro, Windows CE, a placa e jogos rodando
 - [Abrindo um ATM-1018 novo na caixa](https://www.youtube.com/watch?v=_xUiOTD8bpQ) (6:07) — unboxing de uma unidade nova
 
 ## O que saiu na época
