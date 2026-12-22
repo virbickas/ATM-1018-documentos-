@@ -45,13 +45,13 @@ Não encontrei fotos nem informações sobre ele na internet. A distribuição s
 
 ## O problema do driver de som
 
-O maior mistério da máquina: **não consigo encontrar o driver de áudio**. Sem ele, não consigo fazer o som funcionar no Windows 95, e nenhuma busca na internet retornou qualquer driver, manual de serviço ou documentação técnica da placa.
+O maior mistério da máquina: **não consigo encontrar o driver de áudio**. Nenhuma busca na internet retornou qualquer driver, manual de serviço ou documentação técnica da placa.
 
 **Se você sabe de alguma coisa — driver, manual, propaganda, ou se você RECEBEU um desses na época — por favor abra uma issue neste repositório ou comente nos vídeos.** Qualquer informação ajuda a reconstruir essa história.
 
 ## Vídeos
 
-- [ATM-1018: o computador que o Brasil nunca viu — Internet Terminal da Asia Total](https://www.youtube.com/watch?v=u_vYsR9Kbkg) (18:30) — a máquina por fora e por dentro, Windows CE, a placa e jogos rodando
+- [ATM-1018: o computador que o Brasil nunca viu — Internet Terminal da Asia Total](https://www.youtube.com/watch?v=u_vYsR9Kbkg) (18:30) — a máquina por fora e por dentro, Windows CE e a placa
 - [Abrindo um ATM-1018 novo na caixa](https://www.youtube.com/watch?v=_xUiOTD8bpQ) (6:07) — unboxing de uma unidade nova
 
 ## O que saiu na época
@@ -66,7 +66,6 @@ A pasta [`fotos/`](fotos/) tem fotos em alta resolução da máquina, da caixa, 
 ## O que vem a seguir
 
 - Mais fotos em alta resolução e documentação da placa
-- Dump da BIOS (já feito, a publicar)
 - Continuar a busca pelo driver de som e por qualquer documentação oficial
 
 ---
